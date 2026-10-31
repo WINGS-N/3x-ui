@@ -23,9 +23,11 @@ internal/web/dist/*
 !internal/web/dist/.gitkeep
 release/
 node_modules/
+build/
 
 # Ignore compiled binaries
 main
+3x-ui
 
 # Ignore OS specific files
 .DS_Store
